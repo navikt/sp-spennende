@@ -7,6 +7,8 @@ Spennende
 
 Forteller Spleis når noe er endret på en person i Infotrygd, slik at Spleis kan oppdatere saken.
 
+Imaget heter `sp-spennende` som repoet, men Nais-applikasjonen heter av historiske grunner `spennende` og ikke `sp-spennende`.
+
 ## Hva appen gjør
 
 Endringer i Infotrygd replikeres til Kafka. Appen lagrer hver endring og sender en beskjed om at personen er endret. Kommer det flere endringer på samme person tett etter hverandre, venter appen litt og sender én beskjed for dem. Appen sjekker hvert minutt om det er beskjeder som er klare til å sendes.
